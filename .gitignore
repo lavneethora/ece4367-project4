@@ -1,0 +1,9 @@
+# Ignore everything by default, then allow only the code.
+*
+!.gitignore
+!README.md
+!Project4.py
+!Project4_(1).py
+!Project4.m
+!project4_1.m
+!card_templates.mat
